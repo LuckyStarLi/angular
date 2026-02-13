@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hello World - Test</title>
+    <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.6.9/angular.min.js"></script>
+</head>
+<body ng-app="helloWorldApp">
+    <div ng-controller="HelloController as ctrl">
+        <h1>{{ctrl.message}}</h1>
+        <p>This is a simple Hello World application for testing purposes.</p>
+        <input type="text" ng-model="ctrl.userInput" placeholder="Enter your name">
+        <p>Hello {{ctrl.userInput || 'World'}}!</p>
+    </div>
+
+    <script src="/app/hello-world.js"></script>
+</body>
+</html>
